@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>비서야</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="logo">
+          <span class="dot purple"></span>
+          <span class="dot mint"></span>
+          <h1>비서야</h1>
+        </div>
+        <div class="status-pill" id="statusPill">
+          <span class="status-dot"></span>
+          <span id="statusText">준비 중...</span>
+        </div>
+      </header>
+
+      <main class="stage">
+        <canvas id="waveform"></canvas>
+        <div class="hint" id="hint">"비서야" 하고 불러봐!</div>
+      </main>
+
+      <footer class="captions">
+        <div class="bubble user" id="userBubble">
+          <span class="label">나</span>
+          <p id="userText">—</p>
+        </div>
+        <div class="bubble ai" id="aiBubble">
+          <span class="label">비서야</span>
+          <p id="aiText">—</p>
+        </div>
+      </footer>
+
+      <button id="startBtn" class="start-btn">🎤 시작하기</button>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
